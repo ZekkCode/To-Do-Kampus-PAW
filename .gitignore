@@ -1,0 +1,15 @@
+﻿# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs & cache
+*.log
+cache/
+tmp/
+
+# PHP composer (kalau nanti pakai)
+vendor/
+
+# Env/secret (kalau nanti pakai)
+.env
